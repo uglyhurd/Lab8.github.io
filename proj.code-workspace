@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "../../proj"
+		},
+		{
+			"path": "E:/practics"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Manipulator"
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": []
+	}
+}
